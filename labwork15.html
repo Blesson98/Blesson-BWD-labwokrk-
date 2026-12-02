@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Square to Circle Animation</title>
+
+    <style>
+        body {
+            background-color: #f2f2f2;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .box {
+            width: 150px;
+            height: 150px;
+            background-color: blue;
+            animation: shape 3s infinite alternate;
+        }
+
+        @keyframes shape {
+            0% {
+                border-radius: 0%;
+                background-color: blue;
+                transform: rotate(0deg);
+            }
+
+            100% {
+                border-radius: 50%;
+                background-color: red;
+                transform: rotate(360deg);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="box"></div>
+
+</body>
+</html>
